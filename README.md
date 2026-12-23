@@ -19,3 +19,19 @@ reproduce this choppiness.
 
 ![Title Screen](./title.png)
 ![Gameplay](./game.png)
+
+
+# Japanese Translation
+Thanks to [satoru.net](http://satoru.net) for providing a Japanese translation
+that includes some improvements and bugfixes. This is playable on their site:
+
+[https://8bit-hub.satoru.net/run/essayicey_ja](https://8bit-hub.satoru.net/run/essayicey_ja)
+
+There are several other homebrew NES projects playable there in both English
+and Japanese so check it out.
+
+The patched Japanese rom is included here as "essay_icey_ja.nes". A
+patch script to create the Japanese rom is included in the "ja" folder
+along with some notes. All credit goes to [satoru.net](http://satoru.net) for
+the work in that folder.
+
